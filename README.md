@@ -24,6 +24,8 @@ Everything is stored locally in plain files. No account, no network, no dependen
 
 ## Install
 
+If you already use the [Intelligenza Umana marketplace](https://github.com/Intelligenza-Umana/iu-marketplace#add-the-marketplace), run `claude plugin install learning-ledger@intelligenza-umana` to install this plugin from the shared catalog.
+
 ```bash
 claude plugin marketplace add Intelligenza-Umana/iu-learning-ledger
 claude plugin install learning-ledger@learning-ledger
